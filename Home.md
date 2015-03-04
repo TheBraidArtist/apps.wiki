@@ -1,0 +1,1 @@
+We're developing some apps to help track data related to natural hair care, styling, and products.  
